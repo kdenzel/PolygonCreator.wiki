@@ -8,4 +8,4 @@ Open the file with a text editor of your choice and voilà, the last line repres
 
 Now you can put this array into your code and multiply the values with the dimension your polygon has in your game.
 
-![No image found](https://github.com/kdenzel/PolygonCreator/releases/download/v1.1/screenshot.png)
+![No image found](https://imagr.eu/up/8Mw5r_screenshot.png)
