@@ -17,7 +17,7 @@ float vertices = new float[]{0.18035f, 0.85395f, ....});
 
 public float[] getVertices(float width, float height) {
    float[] tmpV = new float[vertices.length];
-   for (int i = 0; i < verticesInPercent.length; i++) {
+   for (int i = 0; i < vertices.length; i++) {
       if (i % 2 == 0) {
          tmpV[i] = vertices[i] * width;
       } else {
