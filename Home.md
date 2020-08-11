@@ -11,5 +11,24 @@ Open the file with a text editor of your choice and voilà, the last line repres
 Now you can put this array into your code and multiply the values with the dimension your polygon has in your game.
 
 ```
-Polygon polygon = new Polygon(new float[]{0.18035f, 0.85395f, ....});
+float vertices = new float[]{0.18035f, 0.85395f, ....});
+
+...
+
+public float[] getVertices(float width, float height) {
+            float[] tmpV = new float[verticesInPercent.length];
+            for (int i = 0; i < verticesInPercent.length; i++) {
+                if (i % 2 == 0) {
+                    tmpV[i] = verticesInPercent[i] * width;
+                } else {
+                    tmpV[i] = verticesInPercent[i] * height;
+                }
+            }
+            return tmpV;
+}
+
+...
+
+Polygon polygon = new Polygon(getVertices(width, height));
+
 ```
