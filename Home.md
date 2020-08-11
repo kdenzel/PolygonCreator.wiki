@@ -1,6 +1,6 @@
 # Use the app
 
-To run this application you need the Java Runtime Environment > Java 8 installed.
+To run this application you need the Java Runtime Environment >= Java 8 installed.
 
 Go to `File -> Open` and select some image file. Now you can draw a polygon around your image. When you are finished with drawing your polygon around your Image, go to `File -> Export Polygon` and save it as a new file. Enter a filename.
 
