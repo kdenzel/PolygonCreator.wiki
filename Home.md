@@ -9,3 +9,7 @@ Open the file with a text editor of your choice and voilà, the last line repres
 ![No image found](https://imagr.eu/up/vsKRr_example.png)
 
 Now you can put this array into your code and multiply the values with the dimension your polygon has in your game.
+
+```
+Polygon polygon = new Polygon(new float[]{0.18035f, 0.85395f, ....});
+```
