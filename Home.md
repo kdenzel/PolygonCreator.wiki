@@ -6,7 +6,7 @@ Go to `File -> Open` and select some image file. Now you can draw a polygon arou
 
 Open the file with a text editor of your choice and voilà, the last line represents the float array with your vertices. The values are stored in the format from 0 - 1, where 1/1 is the width/height and 0/0 is the bottom left corner of your image.
 
-![No image found](https://imagr.eu/up/vsKRr_example.png)
+![No image found](https://imagr.eu/up/MIIrO_example.png)
 
 Now you can put this array into your code and multiply the values with the dimension your polygon has in your game.
 
