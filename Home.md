@@ -32,3 +32,5 @@ public float[] getVertices(float width, float height) {
 Polygon polygon = new Polygon(getVertices(width, height));
 
 ```
+
+**IMPORTANT:** The polygon **MUST** be drawn in COUNTER CLOCKWISE direction for use of collision detection. See [Intersector.overlapConvexPolygons](https://libgdx.badlogicgames.com/ci/nightlies/docs/api/com/badlogic/gdx/math/Intersector.html#overlapConvexPolygons-com.badlogic.gdx.math.Polygon-com.badlogic.gdx.math.Polygon-com.badlogic.gdx.math.Intersector.MinimumTranslationVector-). Otherwise the minimum translation vector returns false values and glitches appear.
